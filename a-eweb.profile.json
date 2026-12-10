@@ -1,0 +1,34 @@
+{
+  "site": "mantrawellnessbali",
+  "originalUrl": "https://mantrawellnessbali.com/",
+  "originalDomain": "mantrawellnessbali.com",
+  "siteType": "single-page",
+  "industry": "hotel-wellness",
+  "autoDeploy": false,
+  "homePageLocked": false,
+  "fonts": { "logoFont": "Tay Basal", "allowed": ["Tay Basal"], "maxFamilies": 1 },
+  "colours": { "brand": ["#98975E", "#113D48"], "maxBrandColours": 2 },
+  "header": { "behaviour": "sticky", "navMinPx": 16 },
+  "layout": {
+    "maxSideMarginPx": 64,
+    "maxSectionPaddingPx": 96,
+    "maxFooterVh": 0.4,
+    "footerFitsWithLastSection": true,
+    "sectionsFitOneScreen": "single-page",
+    "exemptSelectors": []
+  },
+  "content": { "copy": "short", "allowEyebrows": false, "allowNumberLabels": false },
+  "motion": { "scrollAnimations": "rich", "allowPinnedSections": false, "allowCursorEffects": false, "heroVideoControls": false },
+  "images": { "allowGeneratedImages": false },
+  "design": {
+    "primary": "#100 Coastal Minimalism",
+    "supporting": [],
+    "layout": ["#27 Bento Grid", "#64 Full-Bleed Image"],
+    "interaction": ["#73 Morphing UI", "#72 Scroll-Triggered Animation"]
+  },
+  "notes": [
+    "User: spacing between elements no more than 5px; reduce gaps.",
+    "User: no play/pause buttons, no numbers on slideshows.",
+    "Tay Basal is caps-only; lacks & ? @ / ( ) glyphs, system fallback covers them."
+  ]
+}

@@ -1,0 +1,378 @@
+{
+ "hero-pool": {
+  "w": 1920,
+  "ratio": 1.7778,
+  "widths": [
+   1280,
+   1920
+  ],
+  "portrait": {
+   "ratio": 0.75,
+   "widths": [
+    640,
+    1080
+   ]
+  }
+ },
+ "hero-shala": {
+  "w": 1920,
+  "ratio": 1.7778,
+  "widths": [
+   1280,
+   1920
+  ],
+  "portrait": {
+   "ratio": 0.75,
+   "widths": [
+    640,
+    1080
+   ]
+  }
+ },
+ "hero-garden": {
+  "w": 1920,
+  "ratio": 1.7778,
+  "widths": [
+   1280,
+   1920
+  ],
+  "portrait": {
+   "ratio": 0.75,
+   "widths": [
+    640,
+    1080
+   ]
+  }
+ },
+ "hero-dome": {
+  "w": 1920,
+  "ratio": 1.7778,
+  "widths": [
+   1280,
+   1920
+  ],
+  "portrait": {
+   "ratio": 0.75,
+   "widths": [
+    640,
+    810
+   ]
+  }
+ },
+ "about-aerial": {
+  "w": 1400,
+  "ratio": 1.4997,
+  "widths": [
+   800,
+   1400
+  ]
+ },
+ "about-shala": {
+  "w": 1400,
+  "ratio": 1.5,
+  "widths": [
+   800,
+   1400
+  ]
+ },
+ "about-team": {
+  "w": 1000,
+  "ratio": 0.6667,
+  "widths": [
+   600,
+   1000
+  ]
+ },
+ "about-waves": {
+  "w": 500,
+  "ratio": 1.0,
+  "widths": [
+   500
+  ]
+ },
+ "about-inhale": {
+  "w": 500,
+  "ratio": 1.0,
+  "widths": [
+   500
+  ]
+ },
+ "suite-pool": {
+  "w": 2000,
+  "ratio": 1.5,
+  "widths": [
+   800,
+   1400,
+   2000
+  ]
+ },
+ "suite-garden": {
+  "w": 2000,
+  "ratio": 1.4997,
+  "widths": [
+   800,
+   1400,
+   2000
+  ]
+ },
+ "suite-corner": {
+  "w": 1620,
+  "ratio": 1.5,
+  "widths": [
+   800,
+   1400,
+   1620
+  ]
+ },
+ "suite-jungle": {
+  "w": 2000,
+  "ratio": 1.5,
+  "widths": [
+   800,
+   1400,
+   2000
+  ]
+ },
+ "suite-lounge": {
+  "w": 1400,
+  "ratio": 1.4997,
+  "widths": [
+   800,
+   1400
+  ]
+ },
+ "move-studio": {
+  "w": 2000,
+  "ratio": 1.7778,
+  "widths": [
+   800,
+   1400,
+   2000
+  ]
+ },
+ "move-reformer": {
+  "w": 1400,
+  "ratio": 0.8,
+  "widths": [
+   600,
+   1000,
+   1400
+  ]
+ },
+ "move-yoga": {
+  "w": 1400,
+  "ratio": 0.6668,
+  "widths": [
+   600,
+   1000,
+   1400
+  ]
+ },
+ "move-shala": {
+  "w": 1400,
+  "ratio": 0.8,
+  "widths": [
+   600,
+   1000,
+   1400
+  ]
+ },
+ "teacher-gio": {
+  "w": 900,
+  "ratio": 0.5625,
+  "widths": [
+   500,
+   900
+  ]
+ },
+ "teacher-komang": {
+  "w": 900,
+  "ratio": 0.5625,
+  "widths": [
+   500,
+   900
+  ]
+ },
+ "rec-plunge": {
+  "w": 1280,
+  "ratio": 1.1765,
+  "widths": [
+   600,
+   1000,
+   1280
+  ]
+ },
+ "rec-pool": {
+  "w": 1000,
+  "ratio": 0.5625,
+  "widths": [
+   600,
+   1000
+  ]
+ },
+ "rec-cowork": {
+  "w": 1400,
+  "ratio": 0.5625,
+  "widths": [
+   600,
+   1000,
+   1400
+  ]
+ },
+ "ret-zen": {
+  "w": 500,
+  "ratio": 0.6667,
+  "widths": [
+   500
+  ]
+ },
+ "ret-tone": {
+  "w": 500,
+  "ratio": 0.6667,
+  "widths": [
+   500
+  ]
+ },
+ "ret-surf": {
+  "w": 422,
+  "ratio": 0.5627,
+  "widths": [
+   422
+  ]
+ },
+ "ret-radiant": {
+  "w": 500,
+  "ratio": 0.6667,
+  "widths": [
+   500
+  ]
+ },
+ "ret-bliss": {
+  "w": 500,
+  "ratio": 0.6676,
+  "widths": [
+   500
+  ]
+ },
+ "ret-reset": {
+  "w": 500,
+  "ratio": 0.6676,
+  "widths": [
+   500
+  ]
+ },
+ "offer-surf": {
+  "w": 1400,
+  "ratio": 1.3333,
+  "widths": [
+   800,
+   1400
+  ]
+ },
+ "offer-fusion": {
+  "w": 1400,
+  "ratio": 1.3333,
+  "widths": [
+   800,
+   1400
+  ]
+ },
+ "offer-endyear": {
+  "w": 1400,
+  "ratio": 1.3333,
+  "widths": [
+   800,
+   1400
+  ]
+ },
+ "cafe-lobby": {
+  "w": 2000,
+  "ratio": 1.7778,
+  "widths": [
+   800,
+   1400,
+   2000
+  ]
+ },
+ "cafe-acai": {
+  "w": 900,
+  "ratio": 1.0,
+  "widths": [
+   500,
+   900
+  ]
+ },
+ "cafe-matcha": {
+  "w": 900,
+  "ratio": 1.0,
+  "widths": [
+   500,
+   900
+  ]
+ },
+ "cafe-fruit": {
+  "w": 900,
+  "ratio": 0.999,
+  "widths": [
+   500,
+   900
+  ]
+ },
+ "cafe-roll": {
+  "w": 900,
+  "ratio": 1.0,
+  "widths": [
+   500,
+   900
+  ]
+ },
+ "shop-tees": {
+  "w": 900,
+  "ratio": 1.0,
+  "widths": [
+   500,
+   900
+  ]
+ },
+ "shop-tumbler": {
+  "w": 900,
+  "ratio": 1.0,
+  "widths": [
+   500,
+   900
+  ]
+ },
+ "shop-skincare": {
+  "w": 900,
+  "ratio": 1.0,
+  "widths": [
+   500,
+   900
+  ]
+ },
+ "shop-mat": {
+  "w": 900,
+  "ratio": 1.0,
+  "widths": [
+   500,
+   900
+  ]
+ },
+ "contact-lounge": {
+  "w": 1400,
+  "ratio": 0.8,
+  "widths": [
+   600,
+   1000,
+   1400
+  ]
+ },
+ "rec-shower": {
+  "w": 1400,
+  "ratio": 1.5,
+  "widths": [
+   800,
+   1400
+  ]
+ }
+}

@@ -1,0 +1,13 @@
+{
+  "site": "mantrawellnessbali",
+  "industry": "hotel-wellness",
+  "style": { "primary": "#100 Coastal Minimalism", "supporting": [], "layout": ["#27 Bento Grid", "#64 Full-Bleed Image"], "interaction": ["#73 Morphing UI", "#72 Scroll-Triggered Animation"] },
+  "fonts": ["Tay Basal"],
+  "palette": ["#98975E", "#113D48", "#FAF7F5", "#EEECC6"],
+  "hero": "full-bleed crossfading resort photos under a solid header, heading bottom-left, glass rate card bottom-right, logo wave lines morphing along the bottom edge",
+  "sections": ["full-bleed hero", "aerial map + pillar bento", "suite switcher with amenity icon rail", "pilates/yoga tab split with teacher card", "recovery bento with pass list", "retreat list + portrait + inclusions", "offer trio with app QR tile", "cafe and shop mosaic", "contact + FAQ accordion", "compact teal footer"],
+  "motifs": ["three logo wave lines drawn as section dividers and morphing slowly"],
+  "components": ["SuiteSwitcher", "MovementTabs", "RetreatPicker", "WaveLines", "FaqAccordion", "HeroCrossfade"],
+  "header": "sticky solid cream, landscape logo left, menu centre, book button right",
+  "footer": "single band on deep teal"
+}
